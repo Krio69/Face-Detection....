@@ -14,6 +14,47 @@ A **real-time face detection system** using **Python** and **OpenCV**. This proj
 - **Extendable for Mask Detection** – Can be upgraded to detect masks using a CNN-based classifier.
 
 ---
+---
+
+## Model Used
+
+- **Face Detection Model:** Haar Cascade Classifier (pre-trained by OpenCV)  
+- **Face Recognition (optional upgrade):** Local Binary Patterns Histograms (LBPH)  
+- **Face Mask Detection (optional upgrade):** Convolutional Neural Networks (CNN) like MobileNetV2
+
+---
+
+## Tech Stack
+
+- **Programming Language:** Python 3.10+  
+- **Computer Vision Library:** OpenCV (`opencv-python`)  
+- **Data Handling:** NumPy  
+- **Optional Deep Learning:** TensorFlow / Keras for mask detection or advanced recognition  
+- **Version Control:** Git & GitHub
+
+---
+
+## How It Works
+
+1. **Start Webcam:** Captures real-time frames from your camera.  
+2. **Convert to Grayscale:** Haar Cascade works faster on grayscale images.  
+3. **Detect Faces:** Using Haar Cascade pre-trained model to locate faces in each frame.  
+4. **Draw Rectangle:** Highlights each detected face with a colored rectangle.  
+5. **Display Name:** Shows predefined name above each rectangle.  
+6. **Face Count:** Shows total number of faces detected on the top-left of the screen.  
+7. **Save Faces:** Cropped face images are automatically saved into the `dataset` folder.  
+8. **Optional Upgrades:** Use LBPH or CNN models for recognition or mask detection.
+
+---
+
+## Requirements
+
+- Python 3.10+  
+- OpenCV: `pip install opencv-python`  
+- NumPy: `pip install numpy`
+
+---
+
 
 ## Demo
 
